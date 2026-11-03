@@ -1,16 +1,16 @@
 {
-    "version": "0.7.0",
+    "version": "0.8.0",
     "description": "Move Claude Code and Codex sessions between machines and agents",
     "homepage": "https://github.com/roeehrl/hopsesh",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/roeehrl/hopsesh/releases/download/v0.7.0/hopsesh_0.7.0_windows_amd64.zip",
-            "hash": "7879a2ee586781631eb469b177cc19aaec080e9a96d76b0a9a407589c09e32f2"
+            "url": "https://github.com/roeehrl/hopsesh/releases/download/v0.8.0/hopsesh_0.8.0_windows_amd64.zip",
+            "hash": "75ed1dfdd3937aa7d8c757f05ff5bd0fed20b4714343ddc340370726036580ca"
         },
         "arm64": {
-            "url": "https://github.com/roeehrl/hopsesh/releases/download/v0.7.0/hopsesh_0.7.0_windows_arm64.zip",
-            "hash": "d1e6d291e536eccb496fdb1188d28a5cad9075070949dc0e994d0a4d8af39a45"
+            "url": "https://github.com/roeehrl/hopsesh/releases/download/v0.8.0/hopsesh_0.8.0_windows_arm64.zip",
+            "hash": "f500b2af882833cdad945a0ff7f3eede8a194e08e6c32ea33c3f69b7a986de75"
         }
     },
     "bin": "hopsesh.exe",
