@@ -1,16 +1,16 @@
 {
-    "version": "0.12.0",
+    "version": "0.12.1",
     "description": "Move Claude Code, Codex, OpenCode and Antigravity sessions between machines",
     "homepage": "https://github.com/roeehrl/hopsesh",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/roeehrl/hopsesh/releases/download/v0.12.0/hopsesh_0.12.0_windows_amd64.zip",
-            "hash": "d6529379db576643eef93081f64c108fe2b3bfbbba7d6dc7a58adc72b91ad762"
+            "url": "https://github.com/roeehrl/hopsesh/releases/download/v0.12.1/hopsesh_0.12.1_windows_amd64.zip",
+            "hash": "d3112b268fa685d0ba48d5c7b8f8921d10b7aacd953d113c0ba6f0b8a8df2d73"
         },
         "arm64": {
-            "url": "https://github.com/roeehrl/hopsesh/releases/download/v0.12.0/hopsesh_0.12.0_windows_arm64.zip",
-            "hash": "5865f332740b5b18122dfc09747d6dd85d5a68648327c177569c112f2e18115d"
+            "url": "https://github.com/roeehrl/hopsesh/releases/download/v0.12.1/hopsesh_0.12.1_windows_arm64.zip",
+            "hash": "6915a1c6e1d3585ab87e50e9b90f51fef27ba1e50b32f97a08e553f985c7e6c7"
         }
     },
     "bin": "hopsesh.exe",
